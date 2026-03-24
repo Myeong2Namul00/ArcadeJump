@@ -1,0 +1,11 @@
+name: ArcadeJump
+version: '1.0-SNAPSHOT'
+main: com.myeongyevillain.arcadejump.Arcadejump
+api-version: 1.20
+commands:
+  점프맵:
+    description: 점프맵 관련 커맨드
+    aliases:
+      - jump
+  점프맵관리:
+    description: 점프맵 관리 커맨드
